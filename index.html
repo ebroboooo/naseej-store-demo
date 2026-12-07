@@ -128,19 +128,19 @@
 
   /* ---------- grid ---------- */
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px 14px;margin-top:22px}
-  .card{text-align:start;width:100%;display:block}
+  .card{text-align:start;width:100%;display:block;min-width:0}
   .card__media{position:relative;display:block;overflow:hidden;background:var(--paper-2);aspect-ratio:3/4}
   .card__media img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.19,.7,.24,1)}
   .card:hover .card__media img{transform:scale(1.035)}
   .card__tag{position:absolute;top:10px;inset-inline-start:10px;background:rgba(246,242,235,.96);font-size:.64rem;padding:4px 9px;letter-spacing:.02em;color:#3B352C;border:1px solid rgba(21,18,14,.1)}
   .card__cue{position:absolute;inset-inline:0;bottom:0;padding:10px 12px;background:linear-gradient(to top,rgba(21,18,14,.42),rgba(21,18,14,0));color:#F6F2EB;font-size:.74rem;opacity:0;transition:opacity .3s}
   .card:hover .card__cue,.card:focus-visible .card__cue{opacity:1}
-  .card__body{padding-top:11px}
-  .card__name{display:block;font-size:.9rem;font-weight:500;line-height:1.5}
-  .card__row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:2px}
-  .card__cat{font-size:.72rem;color:var(--muted)}
-  .card__price{font-size:.86rem;font-variant-numeric:tabular-nums;white-space:nowrap}
-  .card__price i{font-style:normal;font-size:.7rem;color:var(--muted)}
+  .card__body{padding-top:11px;min-width:0}
+  .card__name{display:block;font-size:.9rem;font-weight:500;line-height:1.5;min-width:0;overflow-wrap:anywhere}
+  .card__row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:3px;min-width:0;max-width:100%}
+  .card__cat{font-size:.68rem;color:var(--muted);min-width:0;flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .card__price{font-size:.84rem;font-variant-numeric:tabular-nums;white-space:nowrap;flex:0 0 auto}
+  .card__price i{font-style:normal;font-size:.68rem;color:var(--muted)}
 
   /* ---------- editorial break ---------- */
   .editorial{margin-top:56px;position:relative;background:var(--ink);color:#F2EDE4;overflow:hidden}
@@ -249,6 +249,10 @@
     .band__in .b-full{display:inline}
     .band__in .b-s{display:none}
     .grid{grid-template-columns:repeat(3,1fr);gap:44px 20px;margin-top:26px}
+    .card__name{font-size:.94rem}
+    .card__cat{font-size:.72rem}
+    .card__price{font-size:.88rem}
+    .card__price i{font-size:.7rem}
     .sec{padding-block:64px 0}
     .editorial{margin-top:76px}
     .editorial__in{grid-template-columns:1.05fr 1fr;align-items:center}
