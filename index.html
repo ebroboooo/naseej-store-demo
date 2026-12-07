@@ -228,8 +228,9 @@
   .toast{position:fixed;inset-block-end:24px;inset-inline:0;margin-inline:auto;width:max-content;max-width:88vw;background:var(--ink);color:var(--paper);font-size:.84rem;padding:.6rem 1.1rem;z-index:100;opacity:0;transform:translateY(10px);transition:.28s;pointer-events:none}
   .toast.on{opacity:1;transform:none}
 
-  .js .reveal{opacity:0;transform:translateY(14px)}
-  .reveal.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.19,.7,.24,1)}
+  .reveal{opacity:1;transform:none}
+  .reveal.in{animation:rise .8s cubic-bezier(.19,.7,.24,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
   /* ---------- >= 720 ---------- */
   @media (min-width:720px){
