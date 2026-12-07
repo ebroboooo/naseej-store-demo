@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نسيج | ملابس بقصّات هادية</title>
+<meta name="description" content="نسيج، تشكيلة ملابس بخامات مريحة وقصّات بسيطة. قمصان، تريكو، جواكيت وبناطيل.">
+<meta name="theme-color" content="#F7F4EF">
+<meta property="og:title" content="نسيج | ملابس بقصّات هادية">
+<meta property="og:description" content="تشكيلة الخريف ٢٠٢٦: قطع أساسية بخامات مريحة وقصّات هادية.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316130F'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='38' fill='%23F7F4EF' text-anchor='middle'%3Eن%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EF;
+    --paper-2:#EFEAE1;
+    --ink:#16130F;
+    --muted:#6E675D;
+    --line:rgba(22,19,15,.13);
+    --clay:#8A5A3B;
+    --radius:3px;
+    --wrap:1180px;
+    --pad:20px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    font-weight:400;font-size:16px;line-height:1.75;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+  h1,h2,h3,p{margin:0}
+  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+  /* ---------- header ---------- */
+  .hdr{position:sticky;top:0;z-index:40;background:rgba(247,244,239,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  .hdr.is-stuck{border-bottom-color:var(--line);background:rgba(247,244,239,.94)}
+  .hdr__in{display:flex;align-items:center;gap:18px;height:62px}
+  .brand{display:flex;align-items:baseline;gap:9px;margin-inline-end:auto}
+  .brand b{font-size:1.42rem;font-weight:700;line-height:1}
+  .brand span{font-size:.58rem;letter-spacing:.34em;color:var(--muted);font-weight:500}
+  .nav{display:none;gap:26px;font-size:.95rem;color:var(--muted)}
+  .nav a{position:relative;padding-block:4px}
+  .nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:inline-start;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .nav a:hover{color:var(--ink)}
+  .nav a:hover::after{transform:scaleX(1)}
+  .hdr__act{display:flex;align-items:center;gap:6px}
+  .iconbtn{position:relative;width:42px;height:42px;display:grid;place-items:center;border-radius:50%;transition:background .25s}
+  .iconbtn:hover{background:rgba(22,19,15,.06)}
+  .iconbtn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5}
+  .badge{position:absolute;top:4px;inset-inline-start:4px;min-width:17px;height:17px;border-radius:99px;background:var(--ink);color:var(--paper);font-size:.66rem;line-height:17px;text-align:center;padding-inline:4px;font-weight:600;transform:scale(0);transition:transform .25s cubic-bezier(.2,.9,.3,1.3)}
+  .badge.on{transform:scale(1)}
+
+  /* ---------- hero ---------- */
+  .hero{padding-block:14px 34px}
+  .hero__in{display:grid;gap:22px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;letter-spacing:.16em;color:var(--muted);margin-bottom:16px}
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--clay)}
+  h1{font-size:clamp(2.15rem,8.2vw,4rem);line-height:1.16;font-weight:600;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--clay)}
+  .lede{margin-top:16px;color:var(--muted);font-size:1rem;max-width:46ch}
+  .hero__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:.82rem 1.5rem;border-radius:99px;font-size:.95rem;font-weight:500;transition:transform .25s,background .25s,color .25s,border-color .25s;will-change:transform}
+  .btn--ink{background:var(--ink);color:var(--paper)}
+  .btn--ink:hover{transform:translateY(-2px);background:#241f19}
+  .btn--ghost{border:1px solid var(--line);color:var(--ink)}
+  .btn--ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .hero__media{position:relative;overflow:hidden;border-radius:var(--radius);background:var(--paper-2);aspect-ratio:4/5}
+  .hero__media img{width:100%;height:100%;object-fit:cover}
+  .hero__note{position:absolute;inset-block-end:12px;inset-inline-start:12px;background:rgba(247,244,239,.92);backdrop-filter:blur(6px);font-size:.72rem;padding:6px 11px;border-radius:99px;color:#3d382f;letter-spacing:.02em}
+
+  /* ---------- section head ---------- */
+  .sec{padding-block:38px}
+  section[id],main[id]{scroll-margin-top:78px}
+  .sec__head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .sec__head h2{font-size:clamp(1.4rem,4.4vw,2rem);font-weight:600;line-height:1.2}
+  .sec__head p{font-size:.82rem;color:var(--muted);padding-bottom:4px}
+
+  /* ---------- chips ---------- */
+  .chips{display:flex;gap:8px;overflow-x:auto;padding-block:16px 4px;scrollbar-width:none;-ms-overflow-style:none;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%);mask-image:linear-gradient(to left,transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;padding:.44rem .92rem;border:1px solid var(--line);border-radius:99px;font-size:.86rem;color:var(--muted);white-space:nowrap;transition:.22s}
+  .chip:hover{color:var(--ink);border-color:rgba(22,19,15,.35)}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+
+  /* ---------- grid ---------- */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 12px;margin-top:18px}
+  .card{text-align:start;width:100%;display:block}
+  .card__media{display:block;position:relative;overflow:hidden;border-radius:var(--radius);background:var(--paper-2);aspect-ratio:3/4}
+  .card__media img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .card__media img{transform:scale(1.045)}
+  .card__tag{position:absolute;top:9px;inset-inline-start:9px;background:rgba(247,244,239,.94);font-size:.66rem;padding:3px 9px;border-radius:99px;letter-spacing:.02em}
+  .card__quick{position:absolute;inset-inline:9px;inset-block-end:9px;background:rgba(22,19,15,.9);color:var(--paper);font-size:.8rem;padding:.5rem;border-radius:99px;text-align:center;opacity:0;transform:translateY(8px);transition:.3s}
+  .card:hover .card__quick,.card:focus-visible .card__quick{opacity:1;transform:none}
+  .card__body{padding-top:10px;display:block}
+  .card__name{display:block;font-size:.92rem;font-weight:500;line-height:1.45}
+  .card__row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:4px}
+  .card__cat{font-size:.73rem;color:var(--muted);font-weight:400}
+  .card__price{font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:500}
+  .card__price i{font-style:normal;font-size:.72rem;color:var(--muted);font-weight:400}
+
+  /* ---------- about ---------- */
+  .about{padding-block:44px 8px}
+  .about__in{display:grid;gap:26px}
+  .about__media{overflow:hidden;border-radius:var(--radius);aspect-ratio:4/5;background:var(--paper-2)}
+  .about__media img{width:100%;height:100%;object-fit:cover}
+  .about h2{font-size:clamp(1.5rem,5vw,2.3rem);font-weight:600;line-height:1.25;margin-bottom:14px}
+  .about p{color:var(--muted);max-width:48ch}
+  .points{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0}
+  .points li{display:flex;gap:14px;padding-block:15px;border-top:1px solid var(--line);align-items:baseline}
+  .points b{font-size:.78rem;color:var(--clay);font-variant-numeric:tabular-nums;font-weight:600}
+  .points span{font-size:.95rem}
+  .points small{display:block;color:var(--muted);font-size:.83rem;line-height:1.6}
+
+  /* ---------- footer ---------- */
+  .ftr{margin-top:56px;background:var(--ink);color:#EDE8E0;padding-block:44px 26px}
+  .ftr__in{display:grid;gap:28px}
+  .ftr__brand b{font-size:1.5rem;font-weight:700}
+  .ftr__brand p{color:rgba(237,232,224,.62);font-size:.88rem;margin-top:8px;max-width:34ch}
+  .ftr nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.9rem;color:rgba(237,232,224,.78);align-self:start;justify-content:flex-end}
+  .ftr nav a:hover{color:#fff}
+  .ftr__base{margin-top:34px;padding-top:18px;border-top:1px solid rgba(237,232,224,.14);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+  .ftr__base span{font-size:.76rem;color:rgba(237,232,224,.55)}
+  .ftr__demo{font-size:.74rem !important;color:rgba(237,232,224,.5) !important}
+
+  /* ---------- modal ---------- */
+  .ov{position:fixed;inset:0;z-index:60;display:none}
+  .ov.on{display:block}
+  .ov__bd{position:absolute;inset:0;background:rgba(22,19,15,.46);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:fade .25s ease}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .sheet{position:absolute;inset-inline:0;bottom:0;max-height:93vh;overflow:auto;background:var(--paper);border-radius:16px 16px 0 0;animation:up .35s cubic-bezier(.2,.8,.2,1)}
+  @keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:none;opacity:1}}
+  .sheet__x{position:absolute;top:12px;inset-inline-start:12px;width:38px;height:38px;border-radius:50%;background:rgba(247,244,239,.9);display:grid;place-items:center;z-index:2}
+  .sheet__x svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
+  .pv__media{height:38vh;overflow:hidden;background:var(--paper-2)}
+  .pv__media img{width:100%;height:100%;object-fit:cover}
+  .pv__body{padding:22px 20px 26px}
+  .pv__cat{font-size:.74rem;letter-spacing:.14em;color:var(--muted)}
+  .pv__name{font-size:1.5rem;font-weight:600;margin-top:6px;line-height:1.3}
+  .pv__price{font-size:1.1rem;margin-top:8px;font-variant-numeric:tabular-nums}
+  .pv__price i{font-style:normal;font-size:.8rem;color:var(--muted)}
+  .pv__desc{color:var(--muted);font-size:.93rem;margin-top:12px}
+  .pv__label{font-size:.78rem;color:var(--muted);margin-top:22px;margin-bottom:9px}
+  .pv__val{color:var(--ink)}
+  .swatches{display:flex;gap:9px}
+  .sw{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);position:relative}
+  .sw[aria-pressed="true"]::after{content:"";position:absolute;inset:-4px;border:1px solid var(--ink);border-radius:50%}
+  .sizes{display:flex;gap:8px;flex-wrap:wrap}
+  .sz{min-width:44px;padding:.42rem .6rem;border:1px solid var(--line);border-radius:2px;font-size:.85rem;text-align:center;transition:.2s}
+  .sz[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .pv__add{width:100%;margin-top:24px}
+  .pv__note{font-size:.74rem;color:var(--muted);text-align:center;margin-top:12px}
+
+  /* ---------- cart ---------- */
+  .cart{position:fixed;top:0;bottom:0;left:0;width:min(420px,94vw);background:var(--paper);z-index:70;display:flex;flex-direction:column;transform:translateX(-102%);transition:transform .38s cubic-bezier(.3,.8,.2,1);box-shadow:0 0 60px rgba(0,0,0,.12)}
+  .cart.on{transform:none}
+  .cart__hd{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+  .cart__hd h3{font-size:1.05rem;font-weight:600}
+  .cart__items{flex:1;overflow:auto;padding:6px 20px}
+  .ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding-block:14px;border-bottom:1px solid var(--line);align-items:center}
+  .ci img{width:64px;height:80px;object-fit:cover;border-radius:2px}
+  .ci b{font-size:.88rem;font-weight:500;display:block;line-height:1.4}
+  .ci small{color:var(--muted);font-size:.76rem}
+  .qty{display:inline-flex;align-items:center;gap:6px;margin-top:6px;border:1px solid var(--line);border-radius:99px;padding:1px 4px}
+  .qty button{width:22px;height:22px;line-height:1;font-size:.95rem;color:var(--muted)}
+  .qty span{font-size:.8rem;min-width:14px;text-align:center;font-variant-numeric:tabular-nums}
+  .ci__price{font-size:.85rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .cart__empty{color:var(--muted);font-size:.9rem;text-align:center;padding-block:56px}
+  .cart__ft{border-top:1px solid var(--line);padding:16px 20px 20px}
+  .cart__sum{display:flex;justify-content:space-between;font-size:.95rem;margin-bottom:12px}
+  .cart__sum b{font-variant-numeric:tabular-nums}
+  .cart__ft .btn{width:100%}
+  .cart__demo{font-size:.72rem;color:var(--muted);text-align:center;margin-top:10px}
+
+  /* ---------- toast ---------- */
+  .toast{position:fixed;inset-block-end:22px;inset-inline:0;margin-inline:auto;width:max-content;max-width:88vw;background:var(--ink);color:var(--paper);font-size:.85rem;padding:.62rem 1.1rem;border-radius:99px;z-index:90;opacity:0;transform:translateY(12px);transition:.3s;pointer-events:none}
+  .toast.on{opacity:1;transform:none}
+
+  .reveal{opacity:0;transform:translateY(16px)}
+  .reveal.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+
+  /* ---------- desktop ---------- */
+  @media (min-width:720px){
+    :root{--pad:32px}
+    .hdr__in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:74px}
+    .brand{justify-self:start;margin:0}
+    .nav{display:flex;justify-self:center}
+    .hdr__act{justify-self:end}
+    h1{font-size:clamp(2.6rem,4.4vw,4.4rem)}
+    .grid{grid-template-columns:repeat(3,1fr);gap:22px 18px}
+    .hero__in{grid-template-columns:1.05fr .95fr;align-items:center;gap:44px}
+    .hero{padding-block:34px 44px}
+    .hero__media{aspect-ratio:4/5}
+    .about__in{grid-template-columns:.85fr 1.15fr;align-items:center;gap:52px}
+    .about__media{aspect-ratio:3/4}
+    .sheet{inset:0;margin:auto;width:min(880px,92vw);height:max-content;max-height:88vh;border-radius:4px;animation:pop .3s cubic-bezier(.2,.8,.2,1)}
+    @keyframes pop{from{transform:scale(.98);opacity:0}to{transform:none;opacity:1}}
+    .pv{display:grid;grid-template-columns:.95fr 1.05fr}
+    .pv__media{aspect-ratio:auto;height:100%;min-height:460px}
+    .pv__body{padding:40px 34px}
+    .ftr__in{grid-template-columns:1.4fr 1fr;gap:40px}
+    .sec{padding-block:52px}
+  }
+  @media (min-width:1080px){
+    .grid{grid-template-columns:repeat(4,1fr)}
+    h1{letter-spacing:-.02em}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.001s !important;transition-duration:.001s !important;scroll-behavior:auto !important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#top" aria-label="نسيج، الصفحة الرئيسية"><b>نسيج</b><span>NASEEJ</span></a>
+    <nav class="nav" aria-label="روابط رئيسية">
+      <a href="#shop">المتجر</a>
+      <a href="#about">عن البراند</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <div class="hdr__act">
+      <button class="iconbtn" id="cartBtn" aria-label="السلة" aria-expanded="false" aria-controls="cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartCount" aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div class="hero__txt">
+        <p class="eyebrow">تشكيلة الخريف ٢٠٢٦</p>
+        <h1>هدوم بسيطة،<br>وتفاصيل <em>مدروسة</em>.</h1>
+        <p class="lede">قطع أساسية بخامات مريحة وقصّات هادية، تلبسها كل يوم وتحسّ إنها معمولة لك. من غير زحمة ولا مبالغة.</p>
+        <div class="hero__cta">
+          <a class="btn btn--ink" href="#shop">اتفرّج على المتجر</a>
+          <a class="btn btn--ghost" href="#about">عن البراند</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="assets/img/hero.jpg" alt="موديل لابسة بلوفر بيج وبالطو أبيض وبنطلون واسع في استوديو بإضاءة هادية" width="1100" height="1375" fetchpriority="high">
+        <span class="hero__note">من جلسة تصوير التشكيلة</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="shop">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2>المتجر</h2>
+        <p id="shopCount">٨ قطع</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="تصفية حسب القسم"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about__in">
+      <div class="about__media reveal">
+        <img src="assets/img/rack.jpg" alt="ستاند ملابس خشبي عليه قطع بألوان بيج وهادي" width="1000" height="1282" loading="lazy">
+      </div>
+      <div class="about__txt reveal">
+        <h2>بنعمل قطع قليلة،<br>بس بنختارها بنفسنا.</h2>
+        <p>نسيج بدأ من فكرة إن اللبس اليومي ممكن يكون بسيط وسهل، وفي نفس الوقت شكله مرتّب. بنختار الخامة الأول، وبعدها القصّة، وبعدها اللون.</p>
+        <ul class="points">
+          <li><b>٠١</b><span>خامات مختارة<small>قطن وكتان وصوف مخلوط، بنجرّبها قبل ما ننزّلها.</small></span></li>
+          <li><b>٠٢</b><span>قصّات هادية<small>مريحة في الحركة، ومناسبة للشغل والخروج.</small></span></li>
+          <li><b>٠٣</b><span>كميات صغيرة<small>بننزل كل موديل بعدد محدود، عشان الجودة تفضل ثابتة.</small></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr" id="contact">
+  <div class="wrap ftr__in">
+    <div class="ftr__brand">
+      <b>نسيج</b>
+      <p>متجر ملابس بقصّات هادية وخامات مريحة. القاهرة، مصر.</p>
+    </div>
+    <nav aria-label="روابط الفوتر">
+      <a href="#shop">المتجر</a>
+      <a href="#about">عن البراند</a>
+      <button type="button" data-demo="contact">تواصل معنا</button>
+    </nav>
+  </div>
+  <div class="wrap ftr__base">
+    <span>© ٢٠٢٦ نسيج</span>
+    <span class="ftr__demo">نسخة تجريبية للعرض، المنتجات والأسعار توضيحية.</span>
+  </div>
+</footer>
+
+<!-- product quick view -->
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="pvName" hidden>
+  <div class="ov__bd" data-close></div>
+  <div class="sheet" role="document">
+    <button class="sheet__x" data-close aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="pv">
+      <div class="pv__media"><img id="pvImg" src="" alt=""></div>
+      <div class="pv__body">
+        <p class="pv__cat" id="pvCat"></p>
+        <h3 class="pv__name" id="pvName"></h3>
+        <p class="pv__price"><span id="pvPrice"></span> <i>ج.م</i></p>
+        <p class="pv__desc" id="pvDesc"></p>
+        <p class="pv__label">اللون <span class="pv__val" id="pvColorName"></span></p>
+        <div class="swatches" id="pvColors"></div>
+        <p class="pv__label">المقاس</p>
+        <div class="sizes" id="pvSizes"></div>
+        <button class="btn btn--ink pv__add" id="pvAdd">أضف للسلة</button>
+        <p class="pv__note">الأسعار توضيحية، والمنتجات جزء من نسخة عرض.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- cart -->
+<aside class="cart" id="cart" aria-label="سلة المشتريات" aria-hidden="true">
+  <div class="cart__hd">
+    <h3>السلة</h3>
+    <button class="iconbtn" id="cartClose" aria-label="إغلاق السلة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="cart__items" id="cartItems"></div>
+  <div class="cart__ft">
+    <div class="cart__sum"><span>الإجمالي</span><b><span id="cartTotal">0</span> ج.م</b></div>
+    <button class="btn btn--ink" id="checkout">إتمام الشراء</button>
+    <p class="cart__demo">السلة للعرض بس، مفيش دفع فعلي.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var products = [
+    {id:"p1", name:"قميص كتان كلاسيك", cat:"قمصان", gender:"رجالي", price:1150, img:"assets/img/shirt-linen.jpg", tag:"الأكثر طلبًا",
+     desc:"كتان طبيعي بقصّة مستقيمة، خفيف على الجسم ومناسب للشغل والخروج. بيتغسل بسهولة وبيبان أحسن مع كل لبسة.",
+     alt:"موديل لابس قميص كتان أبيض وبنطلون رمادي في استوديو", colors:[{n:"أبيض",c:"#EDE9E2"},{n:"أزرق",c:"#9FB4C7"},{n:"أسود",c:"#1B1B1B"}], sizes:["S","M","L","XL"]},
+    {id:"p2", name:"بلوفر تريكو مخطط", cat:"تريكو", gender:"رجالي", price:1250, img:"assets/img/knit-stripe.jpg",
+     desc:"تريكو سميك بحسّ دافي ورقبة عالية، بخطوط هادية سهلة التنسيق مع أي بنطلون.",
+     alt:"موديل لابس بلوفر تريكو مخطط بخطوط كحلي وأبيض", colors:[{n:"كحلي",c:"#2C3038"},{n:"بيج",c:"#E7E2D8"}], sizes:["M","L","XL"]},
+    {id:"p3", name:"جاكيت دنيم", cat:"جواكيت", gender:"نسائي", price:1950, img:"assets/img/denim-jacket.jpg", tag:"جديد",
+     desc:"دنيم مغسول بقصّة أوفرسايز، ينفع فوق أي حاجة تقريبًا وبيبقى أحلى كل ما يقدم.",
+     alt:"موديل لابسة جاكيت دنيم أزرق بقصّة واسعة", colors:[{n:"أزرق فاتح",c:"#7BA2C7"},{n:"دنيم غامق",c:"#3A4A5C"}], sizes:["S","M","L"]},
+    {id:"p4", name:"بليزر بيج أوفرسايز", cat:"جواكيت", gender:"نسائي", price:1850, img:"assets/img/blazer-beige.jpg",
+     desc:"بليزر بقصّة واسعة وكتف مظبوط، بيتلبس فوق قميص أو تريكو، وبيكمّل الطقم لوحده.",
+     alt:"موديل لابسة بليزر بيج واسع مع بنطلون من نفس اللون", colors:[{n:"بيج",c:"#D8C7B8"},{n:"بني",c:"#8C7F70"}], sizes:["S","M","L"]},
+    {id:"p5", name:"بنطلون كارجو بيج", cat:"بناطيل", gender:"نسائي", price:890, img:"assets/img/cargo-beige.jpg",
+     desc:"كارجو قطن بجيوب جانبية وقصّة واسعة، مريح جدًا في الحركة وبيمشي مع سنيكرز أو صندل.",
+     alt:"بنطلون كارجو بيج واسع على خلفية بيضاء", colors:[{n:"بيج",c:"#E4D9C6"},{n:"زيتي",c:"#5C5546"}], sizes:["S","M","L","XL"]},
+    {id:"p6", name:"بلوفر تريكو ناعم", cat:"تريكو", gender:"نسائي", price:1150, img:"assets/img/knit-soft.jpg",
+     desc:"تريكو ناعم بلون بيج، خفيف ودافي، رقبته مدوّرة ومريحة تحت الجاكيت.",
+     alt:"موديل لابسة بلوفر تريكو بيج ناعم على خلفية بني فاتح", colors:[{n:"بيج",c:"#D9C6B4"},{n:"أوف وايت",c:"#EDE7DE"}], sizes:["S","M","L"]},
+    {id:"p7", name:"قميص أبيض أوفرسايز", cat:"قمصان", gender:"نسائي", price:1050, img:"assets/img/shirt-oversize.jpg",
+     desc:"قطن بوبلين بقصّة واسعة وكم طويل، بيتلبس محلول أو جوّه البنطلون.",
+     alt:"موديل لابسة قميص أبيض واسع مع بنطلون أبيض", colors:[{n:"أبيض",c:"#F2F0EB"}], sizes:["S","M","L"]},
+    {id:"p8", name:"قميص ساتان", cat:"قمصان", gender:"رجالي", price:1350, img:"assets/img/shirt-satin.jpg",
+     desc:"ساتان بلمعة خفيفة، قصة مظبوطة من غير ما تبقى ضيقة، مناسب للخروج بالليل.",
+     alt:"موديل لابس قميص ساتان أبيض في إضاءة هادية", colors:[{n:"أبيض",c:"#EFEDE8"},{n:"أسود",c:"#2A2A2A"}], sizes:["M","L","XL"]}
+  ];
+
+  var cats = [
+    {key:"الكل", label:"الكل"},
+    {key:"رجالي", label:"رجالي"},
+    {key:"نسائي", label:"نسائي"},
+    {key:"قمصان", label:"قمصان"},
+    {key:"بناطيل", label:"بناطيل"},
+    {key:"تريكو", label:"تريكو"},
+    {key:"جواكيت", label:"جواكيت"}
+  ];
+
+  var $ = function(s){ return document.querySelector(s); };
+  var fmt = function(n){ return new Intl.NumberFormat("en-US").format(n); };
+  var arabicNum = function(n){ return String(n).replace(/\d/g, function(d){ return "٠١٢٣٤٥٦٧٨٩"[d]; }); };
+
+  /* ---------- grid ---------- */
+  var grid = $("#grid"), chips = $("#chips"), active = "الكل";
+
+  function matches(p, key){
+    if(key === "الكل") return true;
+    return p.cat === key || p.gender === key;
+  }
+
+  function cardHTML(p){
+    return '<button class="card" data-id="' + p.id + '" aria-label="' + p.name + '، ' + fmt(p.price) + ' جنيه، نظرة سريعة">' +
+      '<span class="card__media">' +
+        '<img src="' + p.img + '" alt="' + p.alt + '" width="800" height="1067" loading="lazy">' +
+        (p.tag ? '<span class="card__tag">' + p.tag + '</span>' : '') +
+        '<span class="card__quick">نظرة سريعة</span>' +
+      '</span>' +
+      '<span class="card__body">' +
+        '<span class="card__name">' + p.name + '</span>' +
+        '<span class="card__row"><span class="card__cat">' + p.gender + ' · ' + p.cat + '</span>' +
+        '<span class="card__price">' + fmt(p.price) + ' <i>ج.م</i></span></span>' +
+      '</span>' +
+    '</button>';
+  }
+
+  function render(){
+    var list = products.filter(function(p){ return matches(p, active); });
+    grid.innerHTML = list.map(cardHTML).join("");
+    $("#shopCount").textContent = arabicNum(list.length) + (list.length === 1 ? " قطعة" : " قطع");
+  }
+
+  cats.forEach(function(c){
+    var b = document.createElement("button");
+    b.className = "chip";
+    b.type = "button";
+    b.textContent = c.label;
+    b.setAttribute("aria-pressed", c.key === active ? "true" : "false");
+    b.addEventListener("click", function(){
+      active = c.key;
+      [].forEach.call(chips.children, function(el){ el.setAttribute("aria-pressed", el === b ? "true" : "false"); });
+      render();
+    });
+    chips.appendChild(b);
+  });
+
+  render();
+
+  /* ---------- quick view ---------- */
+  var ov = $("#ov"), lastFocus = null, current = null;
+
+  function openProduct(id){
+    var p = products.filter(function(x){ return x.id === id; })[0];
+    if(!p) return;
+    current = p;
+    $("#pvImg").src = p.img;
+    $("#pvImg").alt = p.alt;
+    $("#pvCat").textContent = p.gender + " · " + p.cat;
+    $("#pvName").textContent = p.name;
+    $("#pvPrice").textContent = fmt(p.price);
+    $("#pvDesc").textContent = p.desc;
+
+    var colors = $("#pvColors"); colors.innerHTML = "";
+    var colorName = $("#pvColorName");
+    colorName.textContent = p.colors[0].n;
+    p.colors.forEach(function(col, i){
+      var b = document.createElement("button");
+      b.className = "sw"; b.type = "button";
+      b.style.background = col.c;
+      b.title = col.n;
+      b.setAttribute("aria-label", col.n);
+      b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+      b.addEventListener("click", function(){
+        [].forEach.call(colors.children, function(el){ el.setAttribute("aria-pressed", el === b ? "true" : "false"); });
+        colorName.textContent = col.n;
+      });
+      colors.appendChild(b);
+    });
+
+    var sizes = $("#pvSizes"); sizes.innerHTML = "";
+    p.sizes.forEach(function(s, i){
+      var b = document.createElement("button");
+      b.className = "sz"; b.type = "button"; b.textContent = s;
+      b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+      b.addEventListener("click", function(){
+        [].forEach.call(sizes.children, function(el){ el.setAttribute("aria-pressed", el === b ? "true" : "false"); });
+      });
+      sizes.appendChild(b);
+    });
+
+    lastFocus = document.activeElement;
+    ov.hidden = false; ov.classList.add("on");
+    document.body.style.overflow = "hidden";
+    $(".sheet__x").focus();
+  }
+
+  function closeProduct(){
+    ov.classList.remove("on"); ov.hidden = true;
+    document.body.style.overflow = "";
+    if(lastFocus) lastFocus.focus();
+  }
+
+  grid.addEventListener("click", function(e){
+    var card = e.target.closest(".card");
+    if(card) openProduct(card.getAttribute("data-id"));
+  });
+  ov.addEventListener("click", function(e){ if(e.target.hasAttribute("data-close")) closeProduct(); });
+
+  /* ---------- cart ---------- */
+  var cart = [], cartEl = $("#cart"), cartBtn = $("#cartBtn");
+
+  function openCart(){
+    cartEl.classList.add("on"); cartEl.setAttribute("aria-hidden", "false");
+    cartBtn.setAttribute("aria-expanded", "true");
+  }
+  function closeCart(){
+    cartEl.classList.remove("on"); cartEl.setAttribute("aria-hidden", "true");
+    cartBtn.setAttribute("aria-expanded", "false");
+  }
+
+  function renderCart(){
+    var box = $("#cartItems"), count = 0, total = 0;
+    box.innerHTML = "";
+    if(!cart.length){
+      box.innerHTML = '<p class="cart__empty">السلة فاضية، اختار حاجة من المتجر.</p>';
+    }
+    cart.forEach(function(it){
+      count += it.qty; total += it.qty * it.price;
+      var row = document.createElement("div");
+      row.className = "ci";
+      row.innerHTML = '<img src="' + it.img + '" alt="" width="64" height="80">' +
+        '<div><b>' + it.name + '</b><small>' + it.color + ' · ' + it.size + '</small>' +
+        '<div class="qty"><button data-act="minus" aria-label="تقليل الكمية">−</button><span>' + it.qty + '</span><button data-act="plus" aria-label="زيادة الكمية">+</button></div></div>' +
+        '<div class="ci__price">' + fmt(it.qty * it.price) + ' <small>ج.م</small></div>';
+      row.querySelector('[data-act="minus"]').addEventListener("click", function(){ changeQty(it.id, -1); });
+      row.querySelector('[data-act="plus"]').addEventListener("click", function(){ changeQty(it.id, 1); });
+      box.appendChild(row);
+    });
+    $("#cartTotal").textContent = fmt(total);
+    var badge = $("#cartCount");
+    badge.textContent = count;
+    badge.classList.toggle("on", count > 0);
+  }
+
+  function changeQty(id, delta){
+    for(var i = 0; i < cart.length; i++){
+      if(cart[i].id === id){
+        cart[i].qty += delta;
+        if(cart[i].qty < 1) cart.splice(i, 1);
+        break;
+      }
+    }
+    renderCart();
+  }
+
+  function addToCart(){
+    if(!current) return;
+    var colorEl = $("#pvColors").querySelector('[aria-pressed="true"]');
+    var sizeEl = $("#pvSizes").querySelector('[aria-pressed="true"]');
+    var color = current.colors[Array.prototype.indexOf.call($("#pvColors").children, colorEl)].n;
+    var size = sizeEl ? sizeEl.textContent : "";
+    var line = current.id + "-" + size + "-" + color;
+    var found = cart.filter(function(x){ return x.line === line; })[0];
+    if(found){ found.qty += 1; }
+    else { cart.push({line:line, id:current.id, name:current.name, price:current.price, img:current.img, qty:1, size:size, color:color}); }
+    renderCart();
+    closeProduct();
+    toast("اتضافت للسلة");
+    openCart();
+  }
+
+  $("#pvAdd").addEventListener("click", addToCart);
+  cartBtn.addEventListener("click", function(){ cartEl.classList.contains("on") ? closeCart() : openCart(); });
+  $("#cartClose").addEventListener("click", closeCart);
+  $("#checkout").addEventListener("click", function(){ toast("دي نسخة عرض، الدفع مش مفعّل"); });
+  [].forEach.call(document.querySelectorAll('[data-demo]'), function(el){
+    el.addEventListener("click", function(){ toast("دي نسخة عرض، بيانات التواصل هتتضاف بعد الاتفاق"); });
+  });
+  renderCart();
+
+  /* ---------- toast ---------- */
+  var toastEl = $("#toast"), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("on"); }, 2400);
+  }
+
+  /* ---------- misc ---------- */
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){
+      if(ov.classList.contains("on")) closeProduct();
+      else if(cartEl.classList.contains("on")) closeCart();
+    }
+  });
+
+  var hdr = $("#hdr");
+  var onScroll = function(){ hdr.classList.toggle("is-stuck", window.scrollY > 8); };
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, {threshold:.16});
+    [].forEach.call(document.querySelectorAll(".reveal"), function(el){ io.observe(el); });
+  } else {
+    [].forEach.call(document.querySelectorAll(".reveal"), function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
